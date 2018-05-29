@@ -11,7 +11,7 @@ If you want to run a C node:
 or a T node:
 **./CC5303-Distributed-Systems T localhost 26501**
 
-2. after that use
+2. After that use
 **connect <ip> <port> <Node-type>**
 to establish connections. It is not necessary to include Node-type from a C node. Please establish a connection from both sides.
 
