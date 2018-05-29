@@ -2,7 +2,7 @@ Welcome to the CC5303-Distributed-Systems wiki!
 
 Please go cmake-build-debug with **cd cmake-build-debug**
 
-1. run with:
+1. Run with:
 **./CC5303-Distributed-Systems <Node-type> <ip> <port>**
 
 If you want to run a C node:
