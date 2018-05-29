@@ -18,14 +18,28 @@ to establish connections. It is not necessary to include Node-type from a C node
 Example for establishing one connection between to nodes:
 
 From C node:
-**connect localhost 26501**
+**connect localhost 26501 T**
 
 From T node:
 **connect localhost 26500 C**
 
-3. Then you can send messages from C nodes using:
+3. You need to select a node and execute:
+**start_server**
+
+4. Then you can send messages from C nodes using:
 **message <ip> <port> <text>**
 
 Example:
 **message localhost 26500 Hola como estas!** 
 
+5. You can stop the server by making:
+**stop_server**
+
+6. To migrate please do:
+**migrate <ip> <port> <node-type>**
+
+Example:
+**migrate localhost 26600 T**
+
+7. If you want a server to be a normal node again without migrating you could do:
+**back_to_normal**
